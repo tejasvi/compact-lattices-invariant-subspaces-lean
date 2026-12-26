@@ -38,5 +38,29 @@ import FinInv.CompLatKRun
 import FinInv.SpecCompLatFull
 import FinInv.CompLatKComm
 import FinInv.CompLatFull
+import FinInv.SpecCompLatRefl
+import FinInv.SpecCompLatHull
+import FinInv.SpecCompLatForce
+import FinInv.CompLatNonsplit
+import FinInv.CompLatLift
+import FinInv.CompLatLiftEst
+import FinInv.CompLatLiftArr
+import FinInv.CompLatLiftFour
+import FinInv.CompLatForceA
+import FinInv.CompLatForceB
+import FinInv.CompLatForceC
+import FinInv.CompLatForceD
+import FinInv.CompLatHRun
+import FinInv.CompLatRefl
+import FinInv.CompLatHull
+import FinInv.SpecCompLatKS
+import FinInv.CompLatKSa
+import FinInv.CompLatKSb
+import FinInv.SpecCompLatEx
+import FinInv.CompLatEx
+import FinInv.SpecCompLatChab
+import FinInv.CompLatChab
+import FinInv.SpecCompLatSplit
+import FinInv.CompLatSplit
 
 /-! Root module of the Lean 4 formalization of part of "Compact lattices of invariant subspaces". -/
